@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.env
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Output
+out_wdbc/
+*.tmp
+*.bak
+
+# Editors
+.vscode/
+.idea/

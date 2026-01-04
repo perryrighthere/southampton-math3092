@@ -1,0 +1,13 @@
+Reproduce WDBC outputs:
+  python wdbc_conformal_2x2.py --data-path "C:\Users\a9281\Desktop\Breast Cancer Wisconsin (Diagnostic)\wdbc.data" --outdir "C:\Users\a9281\Desktop\out_wdbc" --overwrite
+
+Main outputs:
+  wdbc_all_results.csv
+  wdbc_summary.csv
+  wdbc_table_2x2_key.tex     (LaTeX \input)
+  wdbc_table_2x2_full.tex    (appendix)
+  wdbc_coverage_curve.png
+  wdbc_efficiency_curve.png
+  wdbc_empty_curve.png       (non-fallback empty-rate diagnostic)
+  wdbc_fallback_curve.png    (APS fallback-trigger diagnostic)
+  metadata.json
